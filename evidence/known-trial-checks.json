@@ -1,0 +1,43 @@
+{
+  "gate_checks": {
+    "all_collision_free": true,
+    "all_planner_evaluations_equal": true,
+    "central_matches_intent_all_episodes": true,
+    "episode_rows": 144,
+    "known_trial_collision_free": true,
+    "known_trial_intent_no_deadlock_or_starvation": true,
+    "pilot_gate_satisfied": true,
+    "seeds": 48
+  },
+  "schema": "warehouse-known-trial/v1",
+  "trial": {
+    "central": {
+      "collision_violations": 0,
+      "deadlock": 0,
+      "deliveries_total": 33,
+      "starvation": 0,
+      "tail_delay": 8
+    },
+    "checker_rejects_same_cell": true,
+    "checker_rejects_swap": true,
+    "intent": {
+      "collision_violations": 0,
+      "deadlock": 0,
+      "deliveries_total": 33,
+      "starvation": 0,
+      "tail_delay": 8
+    },
+    "intent_collision_free": true,
+    "intent_no_starvation": true,
+    "intent_not_deadlocked": true,
+    "reactive": {
+      "collision_violations": 0,
+      "deadlock": 1,
+      "deliveries_total": 0,
+      "starvation": 0,
+      "tail_delay": 120
+    },
+    "reactive_deadlock_observed": true,
+    "trial": "aisle cells 0..6, bay=7 at cell3, horizon 120, start left=0/right=6"
+  }
+}

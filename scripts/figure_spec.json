@@ -1,0 +1,111 @@
+{
+  "title": "Warehouse fleet coordination: which local signal prevents congestion?",
+  "question": "Which local signal prevents congestion?",
+  "slug": "warehouse",
+  "category": "Embodied logistics",
+  "headlines": [
+    "Gate passes: all 144 episodes collision-free; planner evaluations equal",
+    "Policy comparison (mean over 48 episodes): reactive_no_intent 0.00",
+    "Known trial (start 0/6): reactive 0 deliveries / deadlock 1 / tail 120;"
+  ],
+  "design": {
+    "data": "Seven main aisle cells (0–6) with one off-aisle passing bay (cell 7) adjacent 48 seeded episodes × 3 policies = **144 episode rows**. Same planner budget",
+    "mechanism": "Infer queue lengths, intended routes and new orders from local occupancy and reservations. Wait, reroute or exchange a reservation. Prefer deliveries with bounded delays and low communication.",
+    "comparison": "Use a collision-free planner to enforce feasibility. Compare rolling-horizon planning with and without inferred intent at equal compute and communication limits. Measure throughput, tail delay and deadlock rate.",
+    "gate": "Proceed once the smallest aisle trial checks collision freedom, starvation or deadlock, and equalizes information and compute for both planners. Defer deployment without calibrated movement and service-time data."
+  },
+  "gate_lines": [
+    "all_collision_free: True",
+    "all_planner_evaluations_equal: True",
+    "central_matches_intent_all_episodes: True",
+    "episode_rows: 144",
+    "known_trial_collision_free: True",
+    "known_trial_intent_no_deadlock_or_starvation: True",
+    "pilot_gate_satisfied: True"
+  ],
+  "footer": "Release a fleet replay that scales density separately from fleet size. Check whether gains persist when a strong baseline receives the same reservation information.",
+  "alt": "Graphical abstract. Which local signal prevents congestion?. Gate passes: all 144 episodes collision-free; planner evaluations equal Policy comparison (mean over 48 episodes): reactive_no_intent 0.00 Known trial (start 0/6): reactive 0 deliveries / deadlock 1 / tail 120;. Scope: Release a fleet replay that scales density separately from fleet size. Check whether gains persist when a strong baseline receives the same reservation information.",
+  "primary": {
+    "heading": "Policy comparison (mean over 48 seeded episodes)",
+    "header": [
+      "Policy",
+      "Deliveries",
+      "Throughput /100 ticks",
+      "Tail delay",
+      "Mean cycle",
+      "Deadlock rate",
+      "Starvation rate",
+      "Blocked moves"
+    ],
+    "rows": [
+      [
+        "reactive_no_intent",
+        "0.00",
+        "0.00",
+        "120.00",
+        "120.00",
+        "1.000",
+        "0.000",
+        "69.17"
+      ],
+      [
+        "intent_sharing",
+        "33.75",
+        "28.12",
+        "8.00",
+        "7.04",
+        "0.000",
+        "0.000",
+        "0.00"
+      ],
+      [
+        "central_reservation",
+        "33.75",
+        "28.12",
+        "8.00",
+        "7.04",
+        "0.000",
+        "0.000",
+        "0.00"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Known aisle trial (start 0/6)",
+    "header": [
+      "Policy",
+      "Deliveries",
+      "Tail delay",
+      "Deadlock",
+      "Starvation",
+      "Collisions"
+    ],
+    "rows": [
+      [
+        "reactive_no_intent",
+        "0",
+        "120",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "intent_sharing",
+        "33",
+        "8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "central_reservation",
+        "33",
+        "8",
+        "0",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "short": "warehouse"
+}

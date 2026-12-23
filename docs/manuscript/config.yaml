@@ -1,0 +1,33 @@
+paper:
+  title: "Warehouse fleet coordination: which local signal prevents congestion?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. Which local signal prevents congestion?. Gate passes: all 144 episodes collision-free; planner evaluations equal Policy comparison (mean over 48 episodes): reactive_no_intent 0.00 Known trial (start 0/6): reactive 0 deliveries / deadlock 1 / tail 120;. Scope: Release a fleet replay that scales density separately from fleet size. Check whether gains persist when a strong baseline receives the same reservation information."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false
