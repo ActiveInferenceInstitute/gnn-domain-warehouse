@@ -3145,16 +3145,16 @@
       },
       "release_boundary": "Local exploratory synthetic narrow-aisle pilot only. No remote writes, publication, merge or deposit. No deployment or calibrated warehouse performance claim.",
       "schema": "warehouse-pilot-protocol/v1",
-      "study": "Deferred Study 19: Warehouse fleet coordination"
+      "study": "GNN Research Study 19: Warehouse fleet coordination"
     }
   },
   "evidence_files_sha256": {
     "analysis.json": "2f68954dfc40db1728b64cde6a9da15d7ce819d99d5af7a0c55b23a644d71457",
     "episode-results.json": "9c5d3c13726729292c1b18b667cfdbba5a2dffdb13c75bf23c69fa122c40bd43",
     "known-trial-checks.json": "35240f433e9a0dc5f9d0f91d8f93e2712750f0c037a61537bdaf7c6a122207c0",
-    "protocol.json": "5d1a4d80b8f6adcdbc12910e0a62ce786160013d83964e1677160522fd4aff0f"
+    "protocol.json": "38aa9409b02707123ea241448bb07744b4dd27c0a6f1f289a9d8340be5b78b0b"
   },
-  "evidence_manifest_sha256": "7e86b1ca67672e5b398893d9c82a4b85255a24013b24cea7fbedf1940101a8f5",
+  "evidence_manifest_sha256": "3dc7dec337fb52cf233c7b4eb430a06808d2e2d5a886b2ec1dc46418504de716",
   "study": 19,
   "title": "Warehouse fleet coordination"
 }
