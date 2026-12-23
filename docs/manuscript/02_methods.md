@@ -18,7 +18,7 @@
   mean deliveries, 8.00 tail delay, zero deadlock/starvation/collisions. Because
   the two full-information policies share the same planner, equality is a
   fixture result, not evidence that central reservation never adds value.
-- **Deferred:** full warehouse MAPF benchmarks, multi-robot congestion,
+- **Out of scope:** full warehouse MAPF benchmarks, multi-robot congestion,
   stochastic travel/dropoff, asymmetric information, communication loss,
   different planner budgets and calibrated service times.
 - **Boundary:** synthetic protocol only; no remote/public/archive action; prior

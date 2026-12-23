@@ -2,18 +2,27 @@
   "alt": "Graphical abstract. Which local signal prevents congestion?. Gate passes: all 144 episodes collision-free; planner evaluations equal Policy comparison (mean over 48 episodes): reactive_no_intent 0.00 Known trial (start 0/6): reactive 0 deliveries / deadlock 1 / tail 120;. Scope: Release a fleet replay that scales density separately from fleet size. Check whether gains persist when a strong baseline receives the same reservation information.",
   "category": "Embodied logistics",
   "components": {
+    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
     "scripts/illustrate.py": "ab8c2eb6fe1b34679ebb71f5356ce0d434910f056100fa8f578f4cd90b7ffd60",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "9759960fd7f312f0980284be5d075ad993504326ed68a74c7dc5c6bb58cab575",
-    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
-    "tests/test_publication.py": "a0b3da7a5c3e1c05b00799277b77a16dceaa7e27bb70d517fc7151361a826b17"
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722"
   },
+  "concept_doi": "10.5281/zenodo.25580578",
+  "conceptrecid": "25580578",
+  "doi": "10.5281/zenodo.25580579",
+  "doi_status": "10.5281/zenodo.25580579",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-warehouse/releases/tag/v2026.12.23",
   "heading": "Which local signal prevents congestion?",
-  "release_status": "unreleased",
+  "publication_date": "2026-12-23",
+  "release_status": "published",
+  "release_tag": "v2026.12.23",
   "studies": [
     "Policy comparison (mean over 48 seeded episodes)",
     "Known aisle trial (start 0/6)"
   ],
   "title": "Warehouse fleet coordination: which local signal prevents congestion?",
-  "version": "2026.12.23"
+  "version": "2026.12.23",
+  "zenodo_record_id": "25580579",
+  "zenodo_record_url": "https://zenodo.org/records/25580579"
 }

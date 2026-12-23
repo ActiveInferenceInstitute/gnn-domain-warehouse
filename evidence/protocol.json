@@ -36,5 +36,5 @@
   },
   "release_boundary": "Local exploratory synthetic narrow-aisle pilot only. No remote writes, publication, merge or deposit. No deployment or calibrated warehouse performance claim.",
   "schema": "warehouse-pilot-protocol/v1",
-  "study": "Deferred Study 19: Warehouse fleet coordination"
+  "study": "GNN Research Study 19: Warehouse fleet coordination"
 }

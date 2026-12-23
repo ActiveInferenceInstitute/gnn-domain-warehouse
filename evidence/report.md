@@ -1,6 +1,6 @@
 # Warehouse fleet coordination pilot
 
-Local exploratory synthetic narrow-aisle passing-bay pilot for Deferred Study 19. No remote write or public release occurred.
+Local exploratory synthetic narrow-aisle passing-bay pilot for GNN Research Study 19. No remote write or public release occurred.
 
 ## Gate checks
 

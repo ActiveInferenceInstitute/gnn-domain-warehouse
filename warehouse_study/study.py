@@ -42,7 +42,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "warehouse-pilot-protocol/v1",
-        "study": "Deferred Study 19: Warehouse fleet coordination",
+        "study": "GNN Research Study 19: Warehouse fleet coordination",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic narrow-aisle pilot only. No remote writes, publication, merge or deposit. No deployment or calibrated warehouse performance claim.",
         "aisle": {
@@ -170,7 +170,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Warehouse fleet coordination pilot",
         "",
-        "Local exploratory synthetic narrow-aisle passing-bay pilot for Deferred Study 19. No remote write or public release occurred.",
+        "Local exploratory synthetic narrow-aisle passing-bay pilot for GNN Research Study 19. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",

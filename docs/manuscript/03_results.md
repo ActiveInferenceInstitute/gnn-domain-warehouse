@@ -2,7 +2,7 @@
 
 Primary evidence is shown in [@fig:results], secondary comparison in [@fig:sensitivity] and gate verification in [@fig:checks].
 
-Local exploratory synthetic narrow-aisle passing-bay pilot for Deferred Study 19. No remote write or public release occurred.
+Local exploratory synthetic narrow-aisle passing-bay pilot for GNN Research Study 19. No remote write or public release occurred.
 
 ## Gate checks
 

@@ -2,10 +2,11 @@
   "code_files": {
     "run.sh": "ded25b671526b0479679575c5330469b35d7429138f859ac5c3f61b174ccd7e9",
     "tests/test_core.py": "de0f2322c11a7114edff0ac0983d9252de883de0d5e3d7ea9f1ff724071924d1",
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
     "tests/test_study.py": "db84c7f133f12b367e70c1c7df6d8b3ac2c6cab4b5819042d55669569a843775",
-    "warehouse_study/__init__.py": "3bc5d22c3bb743ce0f1d0b9877136c2645a1778a414b254a0407ba8a7a1b1169",
+    "warehouse_study/__init__.py": "dfe828632243143c1d21b9725b524d3d555a985caeea9c8db187e30f5913cc44",
     "warehouse_study/core.py": "089926c286f62b19412439ba00af9a0825ed533558b06ee047353f98b140bae7",
-    "warehouse_study/study.py": "49a3a458773e1a840f740f44b5136a107c794819fb0d3260ba2026846728584a"
+    "warehouse_study/study.py": "a6ab6da51a79fb3435ca6b53a7fddea90dbfb089d8b2fb2d1aabbc417c2552dd"
   },
   "created_by": "warehouse_study.study",
   "evidence_files": {
@@ -22,12 +23,12 @@
       "sha256": "35240f433e9a0dc5f9d0f91d8f93e2712750f0c037a61537bdaf7c6a122207c0"
     },
     "protocol.json": {
-      "bytes": 2145,
-      "sha256": "5d1a4d80b8f6adcdbc12910e0a62ce786160013d83964e1677160522fd4aff0f"
+      "bytes": 2149,
+      "sha256": "38aa9409b02707123ea241448bb07744b4dd27c0a6f1f289a9d8340be5b78b0b"
     },
     "report.md": {
-      "bytes": 1653,
-      "sha256": "27552494f5003b646c75f32daa7b3b0d838dd6c6a32e84ad7957425258efa65f"
+      "bytes": 1657,
+      "sha256": "2afac6509957e8d933120a155d16e356cef75f0e3137a771a397468276bfc889"
     }
   },
   "schema": "warehouse-manifest/v1"

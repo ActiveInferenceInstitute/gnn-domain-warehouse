@@ -1,1 +1,1 @@
-"""Local exploratory pilot for Deferred Study 19 (warehouse coordination)."""
+"""Local exploratory pilot for GNN Research Study 19 (warehouse coordination)."""
