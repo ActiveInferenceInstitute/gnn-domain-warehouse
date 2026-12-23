@@ -3154,7 +3154,7 @@
     "known-trial-checks.json": "35240f433e9a0dc5f9d0f91d8f93e2712750f0c037a61537bdaf7c6a122207c0",
     "protocol.json": "38aa9409b02707123ea241448bb07744b4dd27c0a6f1f289a9d8340be5b78b0b"
   },
-  "evidence_manifest_sha256": "3dc7dec337fb52cf233c7b4eb430a06808d2e2d5a886b2ec1dc46418504de716",
+  "evidence_manifest_sha256": "637610a3f87d833a4babbc1d94f661fb18a66ed0c6ef5589ad37c29d42b0417a",
   "study": 19,
   "title": "Warehouse fleet coordination"
 }

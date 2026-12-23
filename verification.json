@@ -20,17 +20,17 @@
       "report.md": "2afac6509957e8d933120a155d16e356cef75f0e3137a771a397468276bfc889"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "3dc7dec337fb52cf233c7b4eb430a06808d2e2d5a886b2ec1dc46418504de716",
+    "manifest_sha256": "637610a3f87d833a4babbc1d94f661fb18a66ed0c6ef5589ad37c29d42b0417a",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 5,
       "log": "verification/replay.log",
-      "log_sha256": "3516e36a9abbb1d58519d17141c7b847efa77963895ab7f1f9ea60876d909f59",
+      "log_sha256": "365962432c3757c05a2161d8284ff8b628dc7c1e58bebb4624e070667c3dfdd5",
       "ok": true,
       "replayed_files": 5
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "61a5bbab234c819b05a5b7e5b4d56aba6ad216b6e9488d26ae979a447f609472"
+    "study_run_log_sha256": "5671f9e59dd26ebeddbe7ea8a95b27d6f8e985bb918f30cff4bd8326fc36f96e"
   },
   "gate_checks": {
     "all_collision_free": true,
@@ -78,8 +78,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "b9a30a86336e5012133f30d1aeac4f9e2374e9c6471cbe35cd89141d6b5cafe1",
-    "verification/replay.log": "3516e36a9abbb1d58519d17141c7b847efa77963895ab7f1f9ea60876d909f59",
-    "verification/study.log": "61a5bbab234c819b05a5b7e5b4d56aba6ad216b6e9488d26ae979a447f609472",
+    "verification/replay.log": "365962432c3757c05a2161d8284ff8b628dc7c1e58bebb4624e070667c3dfdd5",
+    "verification/study.log": "5671f9e59dd26ebeddbe7ea8a95b27d6f8e985bb918f30cff4bd8326fc36f96e",
     "verification/test-index.csv": "589c97e79036f197696a4d6d8663f215e271b8d49804e84ea2ac9c6b001ecacb"
   },
   "verified_utc": "2026-12-23T03:11:27+00:00"
