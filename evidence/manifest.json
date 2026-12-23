@@ -1,0 +1,34 @@
+{
+  "code_files": {
+    "run.sh": "ded25b671526b0479679575c5330469b35d7429138f859ac5c3f61b174ccd7e9",
+    "tests/test_core.py": "de0f2322c11a7114edff0ac0983d9252de883de0d5e3d7ea9f1ff724071924d1",
+    "tests/test_study.py": "db84c7f133f12b367e70c1c7df6d8b3ac2c6cab4b5819042d55669569a843775",
+    "warehouse_study/__init__.py": "3bc5d22c3bb743ce0f1d0b9877136c2645a1778a414b254a0407ba8a7a1b1169",
+    "warehouse_study/core.py": "089926c286f62b19412439ba00af9a0825ed533558b06ee047353f98b140bae7",
+    "warehouse_study/study.py": "49a3a458773e1a840f740f44b5136a107c794819fb0d3260ba2026846728584a"
+  },
+  "created_by": "warehouse_study.study",
+  "evidence_files": {
+    "analysis.json": {
+      "bytes": 4899,
+      "sha256": "2f68954dfc40db1728b64cde6a9da15d7ce819d99d5af7a0c55b23a644d71457"
+    },
+    "episode-results.json": {
+      "bytes": 70877,
+      "sha256": "9c5d3c13726729292c1b18b667cfdbba5a2dffdb13c75bf23c69fa122c40bd43"
+    },
+    "known-trial-checks.json": {
+      "bytes": 1142,
+      "sha256": "35240f433e9a0dc5f9d0f91d8f93e2712750f0c037a61537bdaf7c6a122207c0"
+    },
+    "protocol.json": {
+      "bytes": 2145,
+      "sha256": "5d1a4d80b8f6adcdbc12910e0a62ce786160013d83964e1677160522fd4aff0f"
+    },
+    "report.md": {
+      "bytes": 1653,
+      "sha256": "27552494f5003b646c75f32daa7b3b0d838dd6c6a32e84ad7957425258efa65f"
+    }
+  },
+  "schema": "warehouse-manifest/v1"
+}

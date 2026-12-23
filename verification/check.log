@@ -1,0 +1,12 @@
+test_all_policies_reproducible_and_collision_free (test_core.WarehouseCoreTests.test_all_policies_reproducible_and_collision_free) ... ok
+test_collision_checker (test_core.WarehouseCoreTests.test_collision_checker) ... ok
+test_geometry_and_passing_bay (test_core.WarehouseCoreTests.test_geometry_and_passing_bay) ... ok
+test_intent_and_central_match_on_multiple_starts (test_core.WarehouseCoreTests.test_intent_and_central_match_on_multiple_starts) ... ok
+test_known_trial (test_core.WarehouseCoreTests.test_known_trial) ... ok
+test_generate_and_verify_evidence (test_study.WarehouseStudyTests.test_generate_and_verify_evidence) ... ok
+test_protocol_declares_equal_compute_and_boundary (test_study.WarehouseStudyTests.test_protocol_declares_equal_compute_and_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.176s
+
+OK

@@ -1,0 +1,178 @@
+{
+  "central_matches_intent_all_episodes": true,
+  "gate_checks": {
+    "all_collision_free": true,
+    "all_planner_evaluations_equal": true,
+    "central_matches_intent_all_episodes": true,
+    "episode_rows": 144,
+    "known_trial_collision_free": true,
+    "known_trial_intent_no_deadlock_or_starvation": true,
+    "pilot_gate_satisfied": true,
+    "seeds": 48
+  },
+  "known_trial_checks": {
+    "central": {
+      "collision_violations": 0,
+      "deadlock": 0,
+      "deliveries_total": 33,
+      "starvation": 0,
+      "tail_delay": 8
+    },
+    "checker_rejects_same_cell": true,
+    "checker_rejects_swap": true,
+    "intent": {
+      "collision_violations": 0,
+      "deadlock": 0,
+      "deliveries_total": 33,
+      "starvation": 0,
+      "tail_delay": 8
+    },
+    "intent_collision_free": true,
+    "intent_no_starvation": true,
+    "intent_not_deadlocked": true,
+    "reactive": {
+      "collision_violations": 0,
+      "deadlock": 1,
+      "deliveries_total": 0,
+      "starvation": 0,
+      "tail_delay": 120
+    },
+    "reactive_deadlock_observed": true,
+    "trial": "aisle cells 0..6, bay=7 at cell3, horizon 120, start left=0/right=6"
+  },
+  "pairwise": {
+    "central_reservation_minus_intent_sharing": {
+      "deadlock": {
+        "mean_difference_left_minus_right": 0.0,
+        "seeds_left_higher": 0,
+        "seeds_left_lower": 0,
+        "seeds_tied": 48
+      },
+      "deliveries_total": {
+        "mean_difference_left_minus_right": 0.0,
+        "seeds_left_higher": 0,
+        "seeds_left_lower": 0,
+        "seeds_tied": 48
+      },
+      "starvation": {
+        "mean_difference_left_minus_right": 0.0,
+        "seeds_left_higher": 0,
+        "seeds_left_lower": 0,
+        "seeds_tied": 48
+      },
+      "tail_delay": {
+        "mean_difference_left_minus_right": 0.0,
+        "seeds_left_higher": 0,
+        "seeds_left_lower": 0,
+        "seeds_tied": 48
+      }
+    },
+    "central_reservation_minus_reactive_no_intent": {
+      "deadlock": {
+        "mean_difference_left_minus_right": -1.0,
+        "seeds_left_higher": 0,
+        "seeds_left_lower": 48,
+        "seeds_tied": 0
+      },
+      "deliveries_total": {
+        "mean_difference_left_minus_right": 33.75,
+        "seeds_left_higher": 48,
+        "seeds_left_lower": 0,
+        "seeds_tied": 0
+      },
+      "starvation": {
+        "mean_difference_left_minus_right": 0.0,
+        "seeds_left_higher": 0,
+        "seeds_left_lower": 0,
+        "seeds_tied": 48
+      },
+      "tail_delay": {
+        "mean_difference_left_minus_right": -112.0,
+        "seeds_left_higher": 0,
+        "seeds_left_lower": 48,
+        "seeds_tied": 0
+      }
+    },
+    "intent_sharing_minus_reactive_no_intent": {
+      "deadlock": {
+        "mean_difference_left_minus_right": -1.0,
+        "seeds_left_higher": 0,
+        "seeds_left_lower": 48,
+        "seeds_tied": 0
+      },
+      "deliveries_total": {
+        "mean_difference_left_minus_right": 33.75,
+        "seeds_left_higher": 48,
+        "seeds_left_lower": 0,
+        "seeds_tied": 0
+      },
+      "starvation": {
+        "mean_difference_left_minus_right": 0.0,
+        "seeds_left_higher": 0,
+        "seeds_left_lower": 0,
+        "seeds_tied": 48
+      },
+      "tail_delay": {
+        "mean_difference_left_minus_right": -112.0,
+        "seeds_left_higher": 0,
+        "seeds_left_lower": 48,
+        "seeds_tied": 0
+      }
+    }
+  },
+  "policies": {
+    "central_reservation": {
+      "collision_violations_total": 0,
+      "deadlock_rate": 0.0,
+      "episodes": 48,
+      "intent_messages_per_tick": [
+        2
+      ],
+      "mean_blocked_moves": 0.0,
+      "mean_cycle_time": 7.037210339,
+      "mean_deliveries": 33.75,
+      "mean_tail_delay": 8.0,
+      "mean_throughput_per_100_ticks": 28.125,
+      "planner_evaluations_per_tick": [
+        2
+      ],
+      "starvation_rate": 0.0
+    },
+    "intent_sharing": {
+      "collision_violations_total": 0,
+      "deadlock_rate": 0.0,
+      "episodes": 48,
+      "intent_messages_per_tick": [
+        2
+      ],
+      "mean_blocked_moves": 0.0,
+      "mean_cycle_time": 7.037210339,
+      "mean_deliveries": 33.75,
+      "mean_tail_delay": 8.0,
+      "mean_throughput_per_100_ticks": 28.125,
+      "planner_evaluations_per_tick": [
+        2
+      ],
+      "starvation_rate": 0.0
+    },
+    "reactive_no_intent": {
+      "collision_violations_total": 0,
+      "deadlock_rate": 1.0,
+      "episodes": 48,
+      "intent_messages_per_tick": [
+        0
+      ],
+      "mean_blocked_moves": 69.166666667,
+      "mean_cycle_time": 120.0,
+      "mean_deliveries": 0.0,
+      "mean_tail_delay": 120.0,
+      "mean_throughput_per_100_ticks": 0.0,
+      "planner_evaluations_per_tick": [
+        2
+      ],
+      "starvation_rate": 0.0
+    }
+  },
+  "schema": "warehouse-pilot-analysis/v1",
+  "unit_of_analysis": "synthetic 120-tick two-robot aisle episode (48 seeds x 3 policies); descriptive"
+}

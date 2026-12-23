@@ -1,0 +1,40 @@
+{
+  "aisle": {
+    "episodes": 48,
+    "horizon_ticks": 120,
+    "initial_goal": "left robot targets main cell 6; right robot targets cell 0; after each delivery goal flips to opposite end",
+    "main_cells": 7,
+    "passing_bay": "off-aisle cell 7 adjacent to main cell 3",
+    "robots": [
+      "R1",
+      "R2"
+    ],
+    "seed_base": 19100,
+    "stall_deadlock_threshold_ticks": 20
+  },
+  "checker": "independent transition checker rejects same-cell and edge-swap transitions; all policy transitions must pass",
+  "date": "2026-12-22",
+  "equal_compute_information": {
+    "intent_messages_per_tick": {
+      "central_reservation": 2,
+      "intent_sharing": 2,
+      "reactive_no_intent": 0
+    },
+    "lookahead_steps": 1,
+    "note": "intent_sharing and central_reservation have identical full information and deterministic one-step search; reactive has local occupancy only",
+    "planner_evaluations_per_tick": 2
+  },
+  "limitations": [
+    "Synthetic one-aisle two-robot geometry; not a full MAPF warehouse benchmark.",
+    "Single passing bay and alternating endpoint deliveries; no congestion chain beyond two robots.",
+    "Intent and central reservation share one deterministic joint rule; equality is a fixture result, not a theorem about all warehouses."
+  ],
+  "policies": {
+    "central_reservation": "same full-information collision-free joint planner and reservation constraints as intent_sharing; tests whether extra central reservation gains exist",
+    "intent_sharing": "broadcast both goals; collision-free joint one-step planner; when head-on, robot closer to bay yields to bay so the other passes; same 2 planner evaluations/tick",
+    "reactive_no_intent": "each robot moves one local step toward goal if next main cell is currently unoccupied; no goal sharing; never enters bay; simultaneous conflict falls back to stay"
+  },
+  "release_boundary": "Local exploratory synthetic narrow-aisle pilot only. No remote writes, publication, merge or deposit. No deployment or calibrated warehouse performance claim.",
+  "schema": "warehouse-pilot-protocol/v1",
+  "study": "Deferred Study 19: Warehouse fleet coordination"
+}
