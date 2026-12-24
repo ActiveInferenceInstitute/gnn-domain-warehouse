@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.warehouse-fleet-coordination-congestion",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.warehouse-fleet-coordination-congestion"
+  },
   "alt": "Graphical abstract. Which local signal prevents congestion?. Gate passes: all 144 episodes collision-free; planner evaluations equal Policy comparison (mean over 48 episodes): reactive_no_intent 0.00 Known trial (start 0/6): reactive 0 deliveries / deadlock 1 / tail 120;. Scope: Release a fleet replay that scales density separately from fleet size. Check whether gains persist when a strong baseline receives the same reservation information.",
   "category": "Embodied logistics",
   "components": {
