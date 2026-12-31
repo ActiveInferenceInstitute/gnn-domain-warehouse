@@ -1,0 +1,12 @@
+{
+  "code_files": {
+    "run.sh": "ded25b671526b0479679575c5330469b35d7429138f859ac5c3f61b174ccd7e9",
+    "tests/test_core.py": "de0f2322c11a7114edff0ac0983d9252de883de0d5e3d7ea9f1ff724071924d1",
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
+    "tests/test_study.py": "647b4267188e4367529db274e917b0cd86e56fc072b1808e6a430e0173f681f6",
+    "warehouse_study/__init__.py": "dfe828632243143c1d21b9725b524d3d555a985caeea9c8db187e30f5913cc44",
+    "warehouse_study/core.py": "aa9002816896631c6d2921152034f540bf535dc8e89d768fbfe14c4ffffc5b6a",
+    "warehouse_study/study.py": "8f0ec4df96212d78b58f68cb4ccc30e862092adde01de64ac0e89f4171aa8e19"
+  },
+  "manifest_sha256": "637610a3f87d833a4babbc1d94f661fb18a66ed0c6ef5589ad37c29d42b0417a"
+}

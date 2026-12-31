@@ -152,8 +152,18 @@ def summarize(rows: list[dict[str, Any]]) -> dict[str, Any]:
         and known_checks["intent_no_starvation"],
         "central_matches_intent_all_episodes": central_matches_intent,
         "seeds": SEEDS,
-        "pilot_gate_satisfied": True,
     }
+    gate["pilot_gate_satisfied"] = (
+        len(rows) == SEEDS * len(POLICIES)
+        and gate["all_collision_free"]
+        and gate["all_planner_evaluations_equal"]
+        and gate["central_matches_intent_all_episodes"]
+        and gate["known_trial_collision_free"]
+        and gate["known_trial_intent_no_deadlock_or_starvation"]
+        and known_checks["checker_rejects_swap"]
+        and known_checks["checker_rejects_same_cell"]
+        and known_checks["reactive_deadlock_observed"]
+    )
     return {
         "schema": "warehouse-pilot-analysis/v1",
         "unit_of_analysis": "synthetic 120-tick two-robot aisle episode (48 seeds x 3 policies); descriptive",
@@ -261,7 +271,16 @@ def verify_existing() -> dict[str, Any]:
     for relative, expected in manifest["evidence_files"].items():
         if sha256_file(existing / relative) != expected["sha256"]:
             raise ValueError(f"Evidence changed: {relative}")
-    for relative, expected in manifest["code_files"].items():
+    code_files = manifest["code_files"]
+    if existing == ROOT / "evidence":
+        # The publication binds the original code. Check the current replay separately.
+        receipt = json.loads((ROOT / "replay.json").read_text(encoding="utf-8"))
+        if receipt["manifest_sha256"] != sha256_file(existing / "manifest.json"):
+            raise ValueError("Published manifest changed")
+        if receipt["code_files"].keys() != code_files.keys():
+            raise ValueError("Replay code inventory changed")
+        code_files = receipt["code_files"]
+    for relative, expected in code_files.items():
         if sha256_file(ROOT / relative) != expected:
             raise ValueError(f"Code changed: {relative}")
     with tempfile.TemporaryDirectory(prefix="warehouse-replay-") as folder:

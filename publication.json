@@ -7,7 +7,7 @@
   "alt": "Graphical abstract. Which local signal prevents congestion?. Gate passes: all 144 episodes collision-free; planner evaluations equal Policy comparison (mean over 48 episodes): reactive_no_intent 0.00 Known trial (start 0/6): reactive 0 deliveries / deadlock 1 / tail 120;. Scope: Release a fleet replay that scales density separately from fleet size. Check whether gains persist when a strong baseline receives the same reservation information.",
   "category": "Embodied logistics",
   "components": {
-    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
+    "scripts/check_evidence.py": "f64906ebdab9b23409a563aa86426920ad9a227e1472462f9a6375d741692d24",
     "scripts/illustrate.py": "ab8c2eb6fe1b34679ebb71f5356ce0d434910f056100fa8f578f4cd90b7ffd60",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "9759960fd7f312f0980284be5d075ad993504326ed68a74c7dc5c6bb58cab575",
