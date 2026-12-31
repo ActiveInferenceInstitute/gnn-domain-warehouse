@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import random
-from collections import deque
+from collections import Counter, deque
 
 MAIN_CELLS = tuple(range(7))
 BAY = 7
@@ -61,9 +61,11 @@ def is_safe_transition(old: tuple[int, int], new: tuple[int, int]) -> bool:
     return True
 
 
-def reactive_moves(old: tuple[int, int], goals: dict[str, int]) -> tuple[tuple[int, int], bool]:
+def reactive_moves(old: tuple[int, int], goals: dict[str, int], *, counts: Counter | None = None) -> tuple[tuple[int, int], bool]:
     proposed = []
     for index, robot in enumerate(ROBOTS):
+        if counts is not None:
+            counts["robot_plans"] += 1
         pos = old[index]
         goal = goals[robot]
         if pos == goal:
@@ -76,14 +78,16 @@ def reactive_moves(old: tuple[int, int], goals: dict[str, int]) -> tuple[tuple[i
         else:
             proposed.append(pos)
     candidate = (proposed[0], proposed[1])
+    if counts is not None:
+        counts["candidates"] += 1
     if is_safe_transition(old, candidate):
         return candidate, False
     return old, True
 
 
-def planned_moves(old: tuple[int, int], goals: dict[str, int], mode: str) -> tuple[tuple[int, int], bool]:
+def planned_moves(old: tuple[int, int], goals: dict[str, int], mode: str, *, counts: Counter | None = None) -> tuple[tuple[int, int], bool]:
     if mode == "reactive_no_intent":
-        return reactive_moves(old, goals)
+        return reactive_moves(old, goals, counts=counts)
     # Full information joint one-step planner with passing-bay yielding.
     temp_goal = {robot: goals[robot] for robot in ROBOTS}
     if BAY not in old:
@@ -102,6 +106,8 @@ def planned_moves(old: tuple[int, int], goals: dict[str, int], mode: str) -> tup
         temp_goal[bay_robot] = 3
     options = []
     for index, robot in enumerate(ROBOTS):
+        if counts is not None:
+            counts["robot_plans"] += 1
         choices = [old[index]] + list(neighbors(old[index]))
         options.append(sorted(set(choices)))
     best_score = None
@@ -110,6 +116,8 @@ def planned_moves(old: tuple[int, int], goals: dict[str, int], mode: str) -> tup
     for a in options[0]:
         for b in options[1]:
             candidate = (a, b)
+            if counts is not None:
+                counts["candidates"] += 1
             if not is_safe_transition(old, candidate):
                 continue
             # Primary: progress toward temporary goals; secondary: true goals.
@@ -145,6 +153,7 @@ def simulate_episode(start_left: int, start_right: int, policy: str, horizon: in
     max_stall = 0
     collision_violations = 0
     blocked_moves = 0
+    counts = Counter()
     for tick in range(1, horizon + 1):
         # Deliveries at tick start if a robot is at its goal.
         for robot in ROBOTS:
@@ -154,7 +163,7 @@ def simulate_episode(start_left: int, start_right: int, policy: str, horizon: in
                 cycles[robot].append(tick - last_delivery[robot])
                 last_delivery[robot] = tick
                 goals[robot] = 6 if goals[robot] == 0 else 0
-        new, blocked = planned_moves(old, goals, policy)
+        new, blocked = planned_moves(old, goals, policy, counts=counts)
         if blocked:
             blocked_moves += 1
         if not is_safe_transition(old, new):
@@ -194,5 +203,9 @@ def simulate_episode(start_left: int, start_right: int, policy: str, horizon: in
         "collision_violations": collision_violations,
         "blocked_moves": blocked_moves,
         "intent_messages_per_tick": intent_messages,
-        "planner_evaluations_per_tick": 2,
+        # Historical field counts robot plans, distinct from joint candidates.
+        "planner_evaluations_per_tick": (
+            counts["robot_plans"] // horizon if counts["robot_plans"] % horizon == 0
+            else counts["robot_plans"] / horizon
+        ),
     }
